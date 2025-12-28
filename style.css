@@ -1,0 +1,265 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    background-color:#17162b;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 200vh;
+    padding: 0;
+    margin: 0;
+}
+
+ /*---------- navbar section------- */
+ nav{
+    position: fixed;
+    margin-top: -200px;
+ }
+.head1{
+   font-size: 35px;
+   margin-left: 40px;
+   margin-bottom: -10;
+   padding: 10px;
+}
+#join{
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    background-color: transparent;
+    padding: 10px 25px;
+    border-radius: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin-left: 280px;
+    margin-top: -12px;
+    font-weight: bold;
+}
+#join:hover{
+     font-weight: bold;
+    text-decoration: none;
+    color: rgb(69, 75, 244);
+    border:none;
+    background-color: rgb(255, 255, 255);
+    padding: 10px 25px;
+    border-radius: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin-left: 280px;
+    margin-top: -12px;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+    margin-left: 500px;
+    margin-top: -30px;
+    font-weight: bold;
+}
+li{
+    color: white;
+}
+li:hover{
+    color:blue;
+}
+
+/*-------------hero section-------- */
+
+.hero{
+   text-indent: 60px;
+   margin-top: 220px;
+}
+.head2{
+     font-size: 57px;
+     margin:2px;
+     font-weight:100%;
+   font-family:Arial, Helvetica, sans-serif;
+}
+.paragraph{
+     padding: 30px; 
+}
+p{
+     text-indent: 30px;
+    margin: 10px;
+    margin: 10px;  
+}
+#btn{
+    background-color:#005ffb;
+    text-decoration: none;
+    color: white;
+    padding: 15px 20px ;
+    border-radius: 10px;
+    border: none;
+    margin-left: 40px;
+    
+}
+#btn:hover{
+    background-color:white;
+    text-decoration: none;
+    color:#005ffb;
+    padding: 15px 20px ;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+    margin-left: 40px;
+}
+#boy{
+    width: 550px;
+    margin-top: -460px;
+    margin-left: 780px;
+}
+.track{
+   margin-left: 300px;
+}
+.head3{
+    padding: 100px;
+    font-size: 65px;
+}
+.line1{
+    color: gray;
+   margin-left: -50px;
+    margin-top: -90px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 15px;
+}
+.line2{
+     color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -5px;
+    margin-left: 40px;
+    font-weight: normal;
+     font-size: 15px;
+}
+
+/*================*/
+ /*about section*/
+/*===============*/
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin-left: 60px;
+ 
+}
+
+.card {
+  position: relative;
+  height: 220px;
+  background: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* default text */
+.size {
+  font-size: 32px;
+  color: #111;
+  transition: opacity 0.3s ease;
+}
+
+/* hover overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.overlay h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.overlay p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* hover effect */
+.card:hover .overlay {
+  opacity: 1;
+}
+
+.card:hover .size {
+  opacity: 0;
+}
+
+/* abouts section 2 */
+.cards2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  width: 90%;
+  max-width: 1200px;
+  margin-left: 60px;
+}
+
+.card2 {
+  position: relative;
+  height: 220px;
+  background: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   margin-top: 70px;
+}
+
+/* default text */
+.sizes {
+  font-size: 32px;
+  color: #111;
+  transition: opacity 0.3s ease;
+}
+
+/* hover overlay */
+.overle {
+  position: absolute;
+  inset: 0;
+  background: rgb(206, 201, 201);
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.overle h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.overle p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* hover effect */
+.card2:hover .overle {
+  opacity: 1;
+}
+
+.card2:hover .sizes {
+  opacity: 0;
+}
